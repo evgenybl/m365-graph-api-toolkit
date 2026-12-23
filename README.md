@@ -161,4 +161,4 @@ The tests use only the Python standard library. They replace `msal` and `request
 
 **Evgeny Blekhman** · [LinkedIn](https://www.linkedin.com/in/evgeny-blekhman/) · [GitHub](https://github.com/evgenybl)
 
-AI & Automation Specialist. Practical AI training, workshops, business automation and integrations.
+AI Implementation & Automation Specialist. Practical AI training, workshops, business automation and integrations.
